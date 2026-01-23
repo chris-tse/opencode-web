@@ -22,8 +22,8 @@ A web-based user interface for [opencode](https://github.com/sst/opencode), prov
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/opencode-ui.git
-cd opencode-ui
+git clone https://github.com/chris-tse/opencode-web.git
+cd opencode-web
 
 # Install dependencies
 bun install
